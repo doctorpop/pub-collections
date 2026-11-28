@@ -6,7 +6,7 @@
             "description": "Classic and historic pubs in central London, many with centuries of history.",
             "iconName": "building.columns",
             "colorName": "blue",
-            "updatedAt": "2026-11-28T18:19:00Z"
+            "updatedAt": "2026-11-28T18:20:00Z"
         }
         ,
         {
@@ -15,7 +15,7 @@
             "description": "Time Out magazine's guide to the best London pubs, 2026",
             "iconName": "building.columns",
             "colorName": "green",
-            "updatedAt": "2026-11-28T18:19:00Z"
+            "updatedAt": "2026-11-28T18:20:00Z"
         }
     ]
 }
