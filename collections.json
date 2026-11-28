@@ -1,0 +1,12 @@
+{
+    "collections": [
+        {
+            "id": "historic-london-pubs",
+            "name": "Historic London Pubs",
+            "description": "Classic and historic pubs in central London, many with centuries of history.",
+            "iconName": "building.columns",
+            "colorName": "orange",
+            "updatedAt": "2026-11-28T00:00:00Z"
+        }
+    ]
+}
