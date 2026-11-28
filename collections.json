@@ -17,5 +17,14 @@
             "colorName": "green",
             "updatedAt": "2026-11-28T18:20:00Z"
         }
+        ,
+        {
+            "id": "timeout-UK-2026",
+            "name": "Time Out UK's Best Pubs 2026",
+            "description": "Time Out magazine's guide to the best UK pubs, 2026",
+            "iconName": "building.columns",
+            "colorName": "black",
+            "updatedAt": "2026-11-28T19:34:00Z"
+        }
     ]
 }
