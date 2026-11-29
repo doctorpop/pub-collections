@@ -21,10 +21,19 @@
         {
             "id": "york-pub-crawl",
             "name": "York Pub Crawl",
-            "description": "Pub crawl through Yor's historic pubs",
+            "description": "Pub crawl through York's historic pubs",
             "iconName": "building.columns",
             "colorName": "blue",
-            "updatedAt": "2026-11-29T16:53:00Z"
+            "updatedAt": "2026-11-29T17:23:00Z"
+        }
+        ,
+        {
+            "id": "rail-station-pubs",
+            "name": "Railway Station Pubs",
+            "description": "Pubs and Bars at UK railway stations",
+            "iconName": "building.columns",
+            "colorName": "blue",
+            "updatedAt": "2026-11-29T17:27:00Z"
         }
     ]
 }
