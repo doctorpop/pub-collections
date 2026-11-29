@@ -17,5 +17,14 @@
             "colorName": "blue",
             "updatedAt": "2026-11-29T11:10:00Z"
         }
+        ,
+        {
+            "id": "york-pub-crawl",
+            "name": "York Pub Crawl",
+            "description": "Pub crawl through Yor's historic pubs",
+            "iconName": "building.columns",
+            "colorName": "blue",
+            "updatedAt": "2026-11-29T16:53:00Z"
+        }
     ]
 }
