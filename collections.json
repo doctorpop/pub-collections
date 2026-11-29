@@ -5,7 +5,7 @@
             "name": "Time Out London's Best Pubs 2026",
             "description": "Time Out magazine's guide to the best London pubs, 2026",
             "iconName": "building.columns",
-            "colorName": "green",
+            "colorName": "blue",
             "updatedAt": "2026-11-29T11:10:00Z"
         }
         ,
@@ -14,7 +14,7 @@
             "name": "Time Out UK's Best Pubs 2026",
             "description": "Time Out magazine's guide to the best UK pubs, 2026",
             "iconName": "building.columns",
-            "colorName": "black",
+            "colorName": "blue",
             "updatedAt": "2026-11-29T11:10:00Z"
         }
     ]
