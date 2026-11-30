@@ -30,10 +30,10 @@
         {
             "id": "rail-station-pubs",
             "name": "Railway Station Pubs",
-            "description": "Pubs and Bars at UK railway stations",
+            "description": "Pubs and bars at UK railway stations",
             "iconName": "building.columns",
-            "colorName": "blue",
-            "updatedAt": "2026-11-29T17:37:00Z"
+            "colorName": "black",
+            "updatedAt": "2026-11-30T10:21:00Z"
         }
     ]
 }
