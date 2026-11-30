@@ -35,5 +35,15 @@
             "colorName": "black",
             "updatedAt": "2026-11-30T10:21:00Z"
         }
+                ,
+        {
+            "id": "transpennine-rail-trail",
+            "name": "Transpennine Rail Trail",
+            "description": "Pubs near railway stations, Stalybridge to Batley",
+            "iconName": "building.columns",
+            "colorName": "black",
+            "updatedAt": "2026-11-30T13:24:00Z"
+        }
+        transpennine-rail-trail
     ]
 }
